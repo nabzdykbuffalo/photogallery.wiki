@@ -1,0 +1,1 @@
+DEMO: http://www.buffalo.edu/content/demo/components/content/gallery.html
